@@ -12,24 +12,28 @@
         <nav>
             <ul>
                 <li><a href="index.html">Accueil</a></li>
-                <li><a href="cours.html">Cours</a></li>
+                <li><a href="cours.html" class="active">Cours</a></li>
                 <li><a href="taches.html">Tâches</a></li>
             </ul>
         </nav>
         <div class="profil">
-            <img src="#" alt="">
+            <img src="#" alt="profil">
             <p class="student-name">Sawadogo Pulcherie</p>
         </div>
     </header>
 
     <main>
         <h1>Mes cours</h1>
+
         <form class="ajout-cours">
-            <label for="nom">Nom du cours *</label>
-                <input type="text" id="nom" name="name">
-            </label>
-            <label for="description">Description
-                <input type="text" id="description" name="description">
+            <div class="label-form">
+                <label for="nom">Nom du cours *</label>
+                    <input type="text" id="nom" name="name">
+            </div>
+            <div class="label-form">
+                <label for="description">Description</label>
+                    <input type="text" id="description" name="description">
+                </div>
             <button type="submit">Ajouter le cours</button>
         </form>
 
