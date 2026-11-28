@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p class="logo">StudyTrack</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="cours.html">Cours</a></li>
+                <li><a href="taches.html">Tâches</a></li>
+            </ul>
+        </nav>
+        <div class="profil">
+            <img src="#" alt="">
+            <p class="student-name">Sawadogo Pulcherie</p>
+        </div>
+    </header>
+
+    <main>
+        <h1>Mes cours</h1>
+        <form class="ajout-cours">
+            <label for="nom">Nom du cours *</label>
+                <input type="text" id="nom" name="name">
+            </label>
+            <label for="description">Description
+                <input type="text" id="description" name="description">
+            <button type="submit">Ajouter le cours</button>
+        </form>
+
+        <section class="courses">
+            <article class="courses-item">
+                <h2>Mathématiques</h2>
+                <p class="description">Algèbre et Calcul</p>
+                <p class="compteur">2 tâches</p>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+
+            <article class="courses-item">
+                <h2>Anglais</h2>
+                <p class="description">Lecture et Expression</p>
+                <p class="compteur">1 tâche</p>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+
+            <article class="courses-item">
+                <h2>Web</h2>
+                <p class="description">HTML, CSS, TypeScript</p>
+                <p class="compteur">1 tâche</p>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+        </section>
+    </main>
+</body>
+</html>

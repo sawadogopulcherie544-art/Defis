@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tâches</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p class="logo">StudyTrack</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="cours.html">Cours</a></li>
+                <li><a href="taches.html">Tâches</a></li>
+            </ul>
+        </nav>
+        <div class="profil">
+            <img src="#" alt="">
+            <p class="student-name">Sawadogo Pulcherie</p>
+        </div>
+    </header>
+
+    <main>
+        <h1>Mes tâches</h1>
+
+        <div class="filtres">
+            <label for="filtre-statut">Statut
+                <select id="filtre-statut">
+                <option value="">Tous</option>
+                <option value="todo">À faire</option>
+                <option value="doing">En cours</option>
+                <option value="done">Terminée</option>
+                </select>
+            </label>
+
+            <label for="filtre-cours">Cours
+                <select id="filtre-cours">
+                <option value="">Tous</option>
+                <option value="1">Mathématiques</option>
+                <option value="2">Web</option>
+                <option value="3">Anglais</option>
+                </select>
+            </label>
+
+            <label for="filtre-priorite">Priorité
+                <select id="filtre-priorite">
+                <option value="">Toutes</option>
+                <option value="low">Basse</option>
+                <option value="medium">Moyenne</option>
+                <option value="high">Haute</option>
+                </select>
+            </label>
+        </div>
+
+        <div class="taches">
+
+            <article class="taches-item">
+                <h2>Quiz de géométrie</h2>
+                <p class="description">Mathématiques ·
+                    <time datetime="2026-11-21">21 nov.</time> ·
+                    <span class="priorite">Haute</span> ·
+                    <span class="badge todo">À faire</span> ·
+                    <span class="retard">En retard</span>
+                </p>
+                <button type="button" class="btn btn-terminer">Marquer terminée</button>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+
+            <article class="taches-item">
+                <h2>Exercices sur les fractions</h2>
+                <p class="description">Mathématiques ·
+                    <time datetime="2026-11-30">30 nov.</time> ·
+                    <span class="priorite">Moyenne</span> ·
+                    <span class="badge todo">À faire</span>
+                </p>
+                <button type="button" class="btn btn-terminer">Marquer terminée</button>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+
+            <article class="taches-item">
+                <h2>Page de profil</h2>
+                <p class="description">Web ·
+                    <time datetime="2026-12-02">02 déc.</time> ·
+                    <span class="priorite">Haute</span> ·
+                    <span class="badge doing">En cours</span>
+                </p>
+                <button type="button" class="btn btn-terminer">Marquer terminée</button>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+
+            <article class="taches-item">
+                <h2>Résumé du chapitre 2</h2>
+                <p class="description">Anglais ·
+                    <time datetime="2027-01-23">23 jan.</time> ·
+                    <span class="priorite">Basse</span> ·
+                    <span class="badge done">Terminée</span>
+                </p>
+                <button type="button" class="btn btn-modifier">Modifier</button>
+                <button type="button" class="btn btn-supprimer">Supprimer</button>
+            </article>
+
+        </div>
+
+        <form class="new-tache">
+            <h2>Nouvelle tâche</h2>
+
+            <label for="title">Titre *</label>
+            <input type="text" id="title" name="title" required>
+
+            <label for="description">Description</label>
+            <input type="text" id="description" name="description">
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="due_date" >
+
+            <label for="cours">Cours *</label>
+            <select id="cours" name="course_id" required>
+            <option value="">Choisir un cours</option>
+            <option value="1">Mathématiques</option>
+            <option value="2">Web</option>
+            <option value="3">Anglais</option>
+            </select>
+
+            <label for="priorite">Priorité</label>
+            <select id="priorite" name="priority">
+            <option value="low">Basse</option>
+            <option value="medium" selected>Moyenne</option>
+            <option value="high">Haute</option>
+            </select>
+
+            <label for="statut">Statut</label>
+            <select id="statut" name="status">
+            <option value="todo" selected>À faire</option>
+            <option value="doing">En cours</option>
+            <option value="done">Terminée</option>
+            </select>
+
+            <button type="submit" class="btn btn-ajouter">Enregistrer la tâche</button>
+
+        </form>
+
+    </main>
+</body>
+</html>

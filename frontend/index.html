@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <p class="logo">StudyTrack</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="cours.html">Cours</a></li>
+                <li><a href="taches.html">Tâches</a></li>
+            </ul>
+        </nav>
+        <div class="profil">
+            <img src="#" alt="">
+            <p class="student-name">Sawadogo Pulcherie</p>
+        </div>
+    </header>
+
+    <main>
+        <h1>Bienvenue, Pulcherie</h1>
+
+        <section class="total-section">
+            <div class="total-element">
+                <p class="titre">Total des tâches</p>
+                <p class="valeur">4</P>
+            </div>
+            <div class="total-element">
+                <p class="titre">Terminées</p>
+                <p class="valeur">1</P>
+            </div>
+            <div class="total-element">
+                <p class="titre">Restantes</p>
+                <p class="valeur">3</p>
+            </div>
+            <div class="total-element">
+                <p class="titre">En retard</p>
+                <p class="valeur">1</p>
+            </div>
+        </section>
+
+        <section class="taches-section">
+
+            <div class="ajouts">
+                <button type="button">+ Ajouter une tâche</button>
+                <button type="button">+ Ajouter un cours</button>
+            </div>
+
+            <div class="double-taches">
+
+                <div class="taches-recentes">
+                    <h2>Tâches récentes</h2>
+                    <ul>
+                        <li>Exercices sur les fractions · Mathématiques 
+                            <span class="badge todo">· À faire</span></li>
+                        <li>Page de profil · Web 
+                            <span class="badge doing">· En cours</span></li>
+                        <li>Résumé du chapitre 2 · Anglais 
+                            <span class="badge done">· Terminée</span></li>
+                    </ul>
+                </div>
+
+                <div class="echeances-proches">
+                    <h2>Échéances proches</h2>
+                    <ul>
+                        <li><time datetime="2026-11-30">30 nov</time> · Exercices sur les fractions</li>
+                        <li><time datetime="2026-12-02">25 déc</time> · Page de profil</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</body>
+</html>
