@@ -24,7 +24,9 @@
     <main>
         <h1>Mes cours</h1>
 
-        <form class="ajout-cours">
+        <div class="overlay" id="overlay"></div>
+
+        <form class="ajout-cours" id="cours-form">
             <div class="label-form">
                 <label for="nom">Nom du cours *</label>
                     <input type="text" id="nom" name="name">
@@ -34,6 +36,7 @@
                     <input type="text" id="description" name="description">
                 </div>
             <button type="submit">Ajouter le cours</button>
+            <button type="button" id="fermer-modal">Fermer</button>           
         </form>
 
         <section class="courses">
@@ -62,5 +65,6 @@
             </article>
         </section>
     </main>
+    <script type="module" src="dist/main.js"></script>
 </body>
 </html>
